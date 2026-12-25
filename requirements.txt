@@ -3,7 +3,7 @@ python-dotenv
 jupyter
 ipykernel
 rapidfuzz
-pandas>=2.2,<3
+pandas>=3.1.2,<4
 streamlit==1.69.0
 altair==6.4.0
 pillow>=11,<13

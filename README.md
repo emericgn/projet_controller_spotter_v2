@@ -88,3 +88,7 @@ Use charts and map outputs as relative signal indicators, not as ground-truth op
 ## Disclaimer shown in app
 
 These randomized data are presented for educational purposes only and are not representative of reality. The author of these visualisations is not responsible for the use of this information by third parties.
+
+## Dependencies
+
+Python dependencies in `requirements.txt` are monitored weekly via [Dependabot](.github/dependabot.yml), with minor and patch updates grouped together and security alerts enabled.
